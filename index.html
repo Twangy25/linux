@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пособие по Линукс</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="download.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+</head>
+<body>
+    <section class="nav-bar">
+        <h1 class="tuy">Linux死</h1>
+        <header class="background-gradient-header">
+            <nav class="main-nav">
+                <a href="#info">[о сайте]</a>
+                <a href="#download">[скачать]</a>
+                <a href="#contact">[вопросы]</a>
+                <a href="#donate">[поддержать проект]</a>
+                <a href="#test">[тест]</a>
+                <a href="https://www.linux.org/pages">[справка]</a>
+            </nav>
+        </header>
+    </section>
+
+    <div class="spacer"></div>
+
+    <div class="content">
+        <section class="section" id="info">
+            <h1>О Linux死</h2>
+            <p>dkjaskdjasljdlaksjdlksad sadasd asd</p>
+        </section>
+
+        <section class="section">
+            <h2>Галерея</h2>
+            <div class="gallery-cont">
+                <div class="gallery">
+                    <img src="g1.png" alt="" class="gallery-img">
+                    <img src="g2.jpg" alt="" class="gallery-img-1">
+                </div>
+            </div>
+            
+        </section>
+
+        <section class="section" id="download">
+            <h2>Скачать</h2>
+            <p>Ссылки на загрузки и инструкции.</p>
+            <h3>Установочный файл Linux死:<button id="dwd-btn">Скачать</button></h3>
+            <h3>Инснтрукия по установке:<button>Посмотреть</button></h3>
+        </section>
+
+        <section class="section" id="contact">
+            <h2>Обратная связь</h2>
+            <p>Свяжитесь с нами для поддержки.</p>
+            <div class=".gallery">
+                <a href="" class="">Telegram</a>
+                <a href="">Gmail</a>
+            </div>
+            
+        </section>
+
+        <section class="section" id="donate">
+
+            <h2>Поддержать</h2>
+
+            <p style="text-align: center; color: #E06E1F; margin-bottom: 15px;">
+                Пожертвования помогают развивать проект.
+            </p>
+
+            
+            <div class="sup-content">
+                
+                <a class="donate-btn" href="https://boosty.to">Boosty</a>
+                <form action="/submit_form" method="post">
+                    <label for="name">Имя:</label><br>
+                    <input type="text" id="name" name="name" required placeholder="Буба"><br><br>
+                    <label for="email">Электронная почта:</label><br>
+                    <input type="email" id="email" name="email" required placeholder="example@gmail.com"><br><br>
+                    <label for="password">Пароль:</label><br>
+                    <input type="password" id="password" name="password" required placeholder="Not 1234" minlength="8" maxlength="256" ><br><br>
+                    
+                    <input type="submit" value="Отправить">
+                </form>
+            </div>
+        </section>
+
+        <section class="section" id="test">
+            <h2>Пример терминала:</h2>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="window-buttons">
+                        <div class="window-btn close"></div>
+                        <div class="window-btn minimize"></div>
+                        <div class="window-btn maximize"></div>
+                    </div>
+                    <div class="terminal-title">user@astra: ~/demo</div>
+                </div>
+                
+                <div class="terminal-output" id="terminalOutput">
+                    <div class="output-line">Демо-терминал Astra Linux Special Edition</div>
+                    <div class="output-line">Версия эмуляции: 1.0</div>
+                    <div class="output-line">Доступные команды: help, ls, cd, pwd, echo, date, whoami, clear, neofetch, nano (демо), sudo (демо)</div>
+                    <div class="output-line">Введите 'help' для списка команд</div>
+                    <div class="output-line"><br></div>
+                </div>
+                
+                <div class="terminal-input-line">
+                    <span class="prompt" id="prompt">user@astra:~/demo$</span>
+                    <input type="text" class="input-field" id="commandInput" autofocus>
+                </div>
+                
+                <div class="info-bar">
+                    <span>Демо-режим | Эмуляция команд</span>
+                    <span>Для реального терминала используйте ttyd</span>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer>
+
+    </footer>
+
+    
+    
+</body>
+</html>
